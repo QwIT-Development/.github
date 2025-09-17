@@ -49,10 +49,10 @@
 - 👨‍❤️‍💋‍👨 **xou** - Design ([@xou](https://yoursit.ee/xou))
 
 ### `⌨️ Developers`
-- [@zypherift](https://github.com/zypherift) 📱🌐🧩
+- [@zypherift](https://github.com/zypherift) 📱🌐
 - [@4831c0](https://github.com/4831c0)📱
 - [@coffeelink](https://github.com/CoffeeLink) ⚙️
-- [@rnxm](https://github.com/rnxm) 📱🧩
+- [@rnxm](https://github.com/rnxm) 📱
 - [@tmarccci](https://github.com/TMarccci) 📱
 - [@Zan1456](https://github.com/Zan1456) 🧩
 - [@SebRHQ](https://github.com/SebRHQ) 📱
